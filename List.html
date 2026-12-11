@@ -1,125 +1,21 @@
 <!DOCTYPE html>
-<html lang="ms">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Nama Pelajar</title>
-
-    <style>
-    body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #dbeafe, #e9d5ff);
-            margin: 0;
-            padding: 0;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .container {
-            background-color: white;
-            width: 380px;
-            padding: 35px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
-            text-align: center;
-        }
-
-        h1 {
-            color: #6d28d9;
-            font-size: 27px;
-            margin-bottom: 10px;
-        }
-
-        p {
-            color: #777;
-            margin-bottom: 25px;
-        }
-
-        ol {
-            padding: 0;
-            list-style: none;
-            counter-reset: pelajar;
-        }
-
-        li {
-            counter-increment: pelajar;
-            background-color: #f3e8ff;
-            color: #4c1d95;
-            padding: 15px;
-            margin: 12px 0;
-            border-radius: 10px;
-            font-weight: bold;
-            text-align: left;
-            transition: 0.3s;
-        }
-
-        li::before {
-            content: counter(pelajar);
-            background-color: #8b5cf6;
-            color: white;
-            padding: 7px 12px;
-            border-radius: 50%;
-            margin-right: 15px;
-        }
-
-        li:hover {
-            background-color: #ddd6fe;
-            transform: translateX(5px);
-        }
-
-        a {
-            display: inline-block;
-            margin-top: 20px;
-            background-color: #7c3aed;
-            color: white;
-            padding: 12px 25px;
-            text-decoration: none;
-            border-radius: 25px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-
-        a:hover {
-            background-color: #5b21b6;
-        }
-
-        .footer {
-            margin-top: 25px;
-            font-size: 12px;
-            color: #aaa;
-        }
-    </style>
 </head>
-
 <body>
 
-    <div class="container">
+    <h1>Senarai Nama Pelajar</h1>
 
-        <h1>🌸 Senarai Nama Pelajar</h1>
+    <ol>
+        <li>Akila</li>
+        <li>Ali</li>
+        <li>Aisya</li>
+        <li>Amira</li>
+        <li>Nurul</li>
+    </ol>
 
-        <p>Senarai nama pelajar kelas kami</p>
-
-        <ol>
-            <li>Akila</li>
-            <li>Ali</li>
-            <li>Aisya</li>
-            <li>Amira</li>
-            <li>Nurul</li>
-        </ol>
-
-        <a href="index.html">← Back to Home</a>
-
-        <div class="footer">
-            ©️ 2026 Senarai Nama Pelajar
-        </div>
-
-    </div>
-    <p>Siap</p>
+    <a href="index.html">Back to Home</a>
 
 </body>
 </html>
-
-
